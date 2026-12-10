@@ -1,0 +1,1122 @@
+/* ============================================================
+    ESTADISTICAS EMPRESARIALES
+    SISTEMA VISUAL GENERAL
+    =========================================================*/
+
+    /* PALETA CLARA */
+
+    .root {
+        -fx-font-family: "Segoe UI";
+        -fx-font-size: 13px;
+        -fx-background-color: #F4F7FB;
+        -fx-text-fill: #263449;
+    }
+
+    .label {
+        -fx-text-fill: #263449;
+    }
+
+    .button {
+        -fx-background-color: #2563EB;
+        -fx-text-fill: white;
+        -fx-font-weight: bold;
+        -fx-background-radius: 7px;
+        -fx-padding: 9px 16px;
+        -fx-cursor: hand;
+    }
+
+    .button:hover {
+        -fx-background-color: #1D4ED8;
+    }
+
+    .button:disabled {
+        -fx-opacity: 0.55;
+    }
+
+    .text-field,
+    .password-field,
+    .text-area,
+    .combo-box,
+    .date-picker {
+        -fx-background-color: white;
+        -fx-border-color: #D8E1ED;
+        -fx-border-radius: 7px;
+        -fx-background-radius: 7px;
+        -fx-padding: 8px;
+    }
+
+    .text-field:focused,
+    .password-field:focused,
+    .text-area:focused,
+    .combo-box:focused {
+        -fx-border-color:#3B82F6;
+        -fx-border-width: 1.5px;
+    }
+
+    .table-view {
+        -fx-background-color: white;
+        -fx-border-color: #E2E8F0;
+        -fx-border-radius: 8px;
+        -fx-background-radius: 8px;
+    }
+
+    .table-view .column-header-background {
+        -fx-background-color: #EDF2F8;
+    }
+
+    .table-view .column-header {
+        -fx-background-color: transparent;
+        -fx-size: 38px;
+    }
+
+    .table-view .column-header .label {
+        -fx-font-weight: bold;
+        -fx-text-fill: #334155;
+    }
+
+    .table-row-cell {
+        -fx-background-color: white;
+        -fx-border-color: transparent transparent #EDF1F6 transparent;
+    }
+
+    .table-row-cell:selected {
+        -fx-background-color: #DBEAFE;
+    }
+
+    .tab-pane .tab-header-area {
+        -fx-background-color: #FFFFFF;
+    }
+
+    .tab-pane .tab {
+        -fx-background-color: #EDF2F8;
+    }
+
+    .tab-pane .tab:selected {
+        -fx-background-color: white;
+    }
+
+    .tab-pane .tab:selected .tab-label {
+        -fx-text-fill: #2563EB;
+        -fx-font-weight: bold;
+    }
+
+    .list-view {
+        -fx-background-color: white;
+        -fx-border-color: #E2E8F0;
+        -fx-background-radius: 8px;
+    }
+
+    .separator {
+        -fx-border-color: #E2E8F0;
+    }
+
+    /* ============================================================
+       MODO OSCURO
+       Se activa agregando tema-oscuro al root
+       =========================================================*/
+
+       .root.tema-oscuro {
+        -fx-background-color: #111827;
+        -fx-text-fill: #E5E7EB;
+       }
+
+       .root.tema-oscuro .label {
+        -fx-text-fill: #E5E7EB;
+       }
+
+       .root.tema-oscuro .button {
+        -fx-background-color: #2563EB;
+        -fx-text-fill: white;
+       }
+
+       .root.tema-oscuro .button:hover {
+        -fx-background-color: #3B82F6;
+       }
+
+       .root.tema-oscuro .text-field,
+       .root.tema-oscuro .password-field,
+       .root.tema-oscuro .text-area,
+       .root.tema-oscuro .combo-box,
+       .root.tema-oscuro .date-picker {
+        -fx-background-color: #1F2937;
+        -fx-text-fill: #F9FAFB;
+        -fx-prompt-text-fill: #9CA3AF;
+        -fx-border-color: #374151;
+       }
+
+       .root.tema-oscuro .table-view,
+       .root.tema-oscuro .list-view {
+        -fx-background-color: #1F2937;
+        -fx-border-color: #374151;
+       }
+
+       .root.tema-oscuro .table-view .column-header-background {
+        -fx-background-color: #273449;
+       }
+
+       .root.tema-oscuro .table-view .column-header .label {
+        -fx-text-fill: #E5E7EB;
+       }
+
+       .root.tema-oscuro .table-row-cell {
+        -fx-background-color: #1F2937;
+        -fx-text-fill: #E5E7EB;
+        -fx-border-color: transparent transparent #374151 transparent;
+       }
+
+       .root.tema-oscuro .table-row-cell:selected {
+        -fx-background-color: #1E40AF;
+       }
+
+       .root.tema-oscuro .tab-pane .tab-header-area {
+        -fx-background-color: #172033;
+       }
+
+       .root.tema-oscuro .tab-pane .tab {
+        -fx-background-color: #273449;
+       }
+
+       .root.tema-oscuro .tab-pane .tab:selected {
+        -fx-background-color: #1F2937;
+       }
+
+       .root.tema-oscuro .tab-pane .tab .tab-label {
+        -fx-text-fill: #CBD5E1;
+       }
+
+       .root.tema-oscuro .tab-pane .tab:selected .tab-label {
+        -fx-text-fill: #60A5FA;
+       }
+
+       .root.tema-oscuro .separator {
+        -fx-border-color: #374151;
+       }
+
+       /* ============================================================
+          GRAFICOS - MODO CLARO
+          =========================================================*/
+
+          .chart {
+            -fx-background-color : transparent;
+            -fx-padding: 12px;
+          }
+
+          .chart-plot-background {
+            -fx-background-color: #FFFFFF;
+          }
+
+          .chart-vertical-grid-lines,
+          .chart-horizontal-grid-lines {
+            -fx-stroke: #E2E8F0;
+          }
+
+          .axis {
+            -fx-tick-label-fill: #64748B;
+          }
+
+          .axis-label {
+            -fx-text-fill: #334155;
+          }
+
+          .chart-legend {
+            -fx-background-color: transparent;
+          }
+
+          .chart-legend-item {
+            -fx-text-fill: #334155;
+          }
+
+          /* Barras */
+          .default-color0.chart-bar {
+            -fx-bar-fill: #2563EB;
+          }
+
+          .default-color1.chart-bar {
+            -fx-bar-fill: #0D9488;
+          }
+
+          .default-color2.chart-bar {
+            -fx-bar-fill: #8B5CF6;
+          }
+
+          /*=====================================================
+            GRAFICOS - MODO OSCURO
+            ===================================================*/
+
+            .root.tema-oscuro .chart-plot-background {
+                -fx-background-color: #1F2937;
+            }
+
+            .root.tema-oscuro .chart-vertical-grid-lines,
+            .root.tema-oscuro .chart-horizontal-grid-lines {
+                -fx-stroke: #374151;
+            }
+
+            .root.tema-oscuro .axis {
+                -fx-tick-label-fill: #CBD5E1;
+            }
+
+            .root.tema-oscuro .axis-label {
+                -fx-text-fill: #E5E7EB;
+            }
+
+            .root.tema-oscuro .chart-legend-item {
+                -fx-text-fill: #E5E7EB;
+            }
+
+            /* ======================================================
+               DASHBOARD - TARJETAS KPI
+               ====================================================*/
+
+               .kpi-card {
+                -fx-background-color: white;
+                -fx-background-radius: 10px;
+                -fx-border-color: #E2E8F0;
+                -fx-border-radius: 10px;
+               }
+
+               .kpi-titulo {
+                -fx-font-size: 11px;
+                -fx-text-fill: #64748B;
+               }
+
+               .kpi-valor {
+                -fx-font-size: 19px;
+                -fx-font-weight: bold;
+                -fx-text-fill: #1E293B;
+               }
+
+               /* ======================================================
+                  DASHBOARD - BOTON SECUNDARIO 
+                  ====================================================*/
+
+                  .boton-secundario {
+                    -fx-background-color: #E8EFFB;
+                    -fx-text-fill: #2563EB;
+                    -fx-font-weight: bold;
+                    -fx-background-radius: 7px;
+                    -fx-border-color: transparent;
+                    -fx-padding: 9px 16px;
+                    -fx-cursor: hand;
+                  }
+
+                  .boton-secundario:hover {
+                    -fx-background-color: #DBEAFE;
+                  }
+
+                  .boton-secundario:selected {
+                    -fx-background-color: #2563EB;
+                    -fx-text-fill: white;
+                  }
+
+   /*=======================================================
+    DASHBOARD - GRAFICOS
+   ============================================================ */
+
+.chart {
+    -fx-background-color: transparent;
+    -fx-padding: 12px;
+}
+
+.chart-plot-background {
+    -fx-background-color: #FFFFFF;
+}
+
+.chart-vertical-grid-lines,
+.chart-horizontal-grid-lines {
+    -fx-stroke: #E2E8F0;
+}
+
+.axis {
+    -fx-tick-label-fill: #64748B;
+}
+
+.axis-label {
+    -fx-text-fill: #334155;
+}
+
+/* Barras */
+
+.default-color0.chart-bar {
+    -fx-bar-fill: #2563EB;
+}
+
+.default-color1.chart-bar {
+    -fx-bar-fill: #0D9488;
+}
+
+/* Lineas */
+
+.default-color0.chart-series-line {
+    -fx-stroke: #2563EB;
+    -fx-stroke-width: 2.5px;
+}
+
+.default-color0.chart-line-symbol {
+    -fx-background-color: #2563EB, white;
+}
+
+/* ============================================================
+   DASHBOARD - MODO OSCURO
+   ============================================================ */
+
+.root.tema-oscuro .kpi-card {
+    -fx-background-color: #1F2937;
+    -fx-border-color: #374151;
+}
+
+.root.tema-oscuro .kpi-titulo {
+    -fx-text-fill: #9CA3AF;
+}
+
+.root.tema-oscuro .kpi-valor {
+    -fx-text-fill: #F9FAFB;
+}
+
+.root.tema-oscuro .boton-secundario {
+    -fx-background-color: #273449;
+    -fx-text-fill: #93C5FD;
+}
+
+.root.tema-oscuro .boton-secundario:hover {
+    -fx-background-color: #374151;
+}
+
+.root.tema-oscuro .boton-secundario:selected {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+}
+
+.root.tema-oscuro .chart-plot-background {
+    -fx-background-color: #1F2937;
+}
+
+.root.tema-oscuro .chart-vertical-grid-lines,
+.root.tema-oscuro .chart-horizontal-grid-lines {
+    -fx-stroke: #374151;
+}
+
+.root.tema-oscuro .axis {
+    -fx-tick-label-fill: #CBD5E1;
+}
+
+.root.tema-oscuro .axis-label {
+    -fx-text-fill: #E5E7EB;
+}
+
+
+/* ==================================================================
+   PANTALLA REGISTROS
+   ================================================================*/
+
+.registros-view {
+    -fx-background-color: #F4F7FB;
+}
+
+.registros-toolbar {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color:#E2E8F0;
+    -fx-border-radius: 10px;
+}
+
+.registros-buscador {
+    -fx-pref-width: 300px;
+    -fx-background-color:#F8FAFC;
+    -fx-border-color: #D8E1ED;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
+
+.registros-contador {
+    -fx-text-fill: #64748B;
+    -fx-font-weight: bold;
+}
+
+.registros-tabla {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 10px;
+}
+
+.registros-tabla .column-header-background {
+    -fx-background-color: #EDF2F8;
+}
+
+.registros-tabla .column-header .label {
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+}
+
+.registros-tabla .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #EDF1F6 transparent;
+}
+
+.registros-tabla .table-row-cell:hover {
+    -fx-background-color: #F1F5F9;
+}
+
+.registros-tabla .table-row-cell:selected {
+    -fx-background-color: #DBEAFE;
+}
+
+/* ==================================================================
+   MODO OSCURO
+   ================================================================*/
+
+.root.tema-oscuro .registros-view {
+    -fx-background-color: #111827;
+}
+
+.root.tema-oscuro .registros-toolbar {
+    -fx-background-color: #1F2937;
+    -fx-border-color: #374151;
+}
+
+.root.tema-oscuro .registros-buscador {
+    -fx-background-color: #273449;
+    -fx-text-fill: #F9FAFB;
+    -fx-prompt-text-fill: #9CA3AF;
+    -fx-border-color: #374151;
+}
+
+.root.tema-oscuro .registros-contador {
+    -fx-text-fill: #9CA3AF;
+}
+
+.root.tema-oscuro .registros-tabla {
+    -fx-background-color: #1F2937;
+    -fx-border-color: #374151;
+}
+
+.root.tema-oscuro .registros-tabla .column-header-background {
+    -fx-background-color: #273449;
+}
+
+.root.tema-oscuro .registros-tabla .column-header .label {
+    -fx-text-fill: #E5E7EB;
+}
+
+.root.tema-oscuro .registros-tabla .table-row-cell {
+    -fx-background-color: #1F2937;
+    -fx-border-color: transparent transparent #374151 transparent;
+}
+
+.root.tema-oscuro .registros-tabla .table-row-cell:hover {
+    -fx-background-color: #273449;
+}
+
+.root.tema-oscuro .registros-tabla .table-row-cell:selected {
+    -fx-background-color: #1E40AF;
+}
+
+/* ============================================================
+   IMPORTACION DE DATOS
+   ============================================================ */
+
+/* Separador entre vista previa y errores */
+.split-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 8px 0;
+}
+
+.split-pane-divider {
+    -fx-background-color: #D8E1ED;
+    -fx-padding: 0 1px;
+}
+
+/* Listas */
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #D8E1ED;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #263449;
+    -fx-padding: 8px;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+/* Tablas */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #D8E1ED;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #DBEAFE;
+}
+
+/* Modo oscuro */
+.root.tema-oscuro .split-pane-divider {
+    -fx-background-color: #374151;
+}
+
+.root.tema-oscuro .list-cell {
+    -fx-background-color: #1F2937;
+    -fx-text-fill: #E5E7EB;
+}
+
+.root.tema-oscuro .list-cell:filled:hover {
+    -fx-background-color: #273449;
+}
+
+.root.tema-oscuro .table-row-cell:filled:hover {
+    -fx-background-color: #273449;
+}
+
+.root.tema-oscuro .table-row-cell:filled:selected {
+    -fx-background-color: #1E40AF;
+}
+
+/* =========================================
+   CONJUNTOS Y CAMPOS
+   ========================================= */
+
+.conjuntos-view {
+    -fx-background-color: #F5F7FB;
+}
+
+.conjuntos-panel {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+}
+
+.seccion-titulo {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1E293B;
+}
+
+.conjuntos-lista {
+    -fx-background-color: #F8FAFC;
+    -fx-background-radius: 8px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-radius: 8px;
+    -fx-padding: 5px;
+}
+
+.conjuntos-lista .list-cell {
+    -fx-padding: 11px;
+    -fx-background-radius: 6px;
+    -fx-text-fill: #334155;
+}
+
+.conjuntos-lista .list-cell:filled:hover {
+    -fx-background-color: #EAF1FF;
+}
+
+.conjuntos-lista .list-cell:filled:selected {
+    -fx-background-color: #DBEAFE;
+    -fx-text-fill: #1D4ED8;
+    -fx-font-weight: bold;
+}
+
+.conjuntos-tabla {
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #E2E8F0;
+}
+
+.conjuntos-acciones {
+    -fx-spacing: 8px;
+}
+
+/* MODO OSCURO */
+
+.root.tema-oscuro .conjuntos-view {
+    -fx-background-color: #0F172A;
+}
+
+.root.tema-oscuro .conjuntos-panel {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+}
+
+.root.tema-oscuro .seccion-titulo {
+    -fx-text-fill: #F1F5F9;
+}
+
+.root.tema-oscuro .conjuntos-lista {
+    -fx-background-color: #0F172A;
+    -fx-border-color: #334155;
+}
+
+.root.tema-oscuro .conjuntos-lista .list-cell {
+    -fx-background-color: #0F172A;
+    -fx-text-fill: #E2E8F0;
+}
+
+.root.tema-oscuro .conjuntos-lista .list-cell:filled:hover {
+    -fx-background-color: #334155;
+}
+
+.root.tema-oscuro .conjuntos-lista .list-cell:filled:selected {
+    -fx-background-color: #1D4ED8;
+    -fx-text-fill: white;
+}
+
+/* =========================================
+   ADMINISTRACION
+   ========================================= */
+
+.admin-view {
+    -fx-background-color: #F5F7FB;
+}
+
+.admin-view > .tab-header-area {
+    -fx-background-color: #F5F7FB;
+}
+
+.admin-view .tab-header-background {
+    -fx-background-color: #F5F7FB;
+}
+
+.admin-view .tab {
+    -fx-background-color: #E8EDF5;
+    -fx-background-radius: 8px 8px 0 0;
+    -fx-padding: 9px 16px;
+}
+
+.admin-view .tab:selected {
+    -fx-background-color: white;
+}
+
+.admin-view .tab .tab-label {
+    -fx-text-fill: #475569;
+    -fx-font-weight: bold;
+}
+
+.admin-view .tab:selected .tab-label {
+    -fx-text-fill: #2563EB;
+}
+
+.admin-panel {
+    -fx-background-color: white;
+    -fx-spacing: 14px;
+}
+
+.admin-tabla {
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+    -fx-border-color: #E2E8F0;
+}
+
+.admin-ruta {
+    -fx-background-color: #EFF6FF;
+    -fx-text-fill: #1E40AF;
+    -fx-padding: 12px;
+    -fx-background-radius: 8px;
+}
+
+/* MODO OSCURO */
+
+.root.tema-oscuro .admin-view {
+    -fx-background-color: #0F172A;
+}
+
+.root.tema-oscuro .admin-view > .tab-header-area,
+.root.tema-oscuro .admin-view .tab-header-background {
+    -fx-background-color: #0F172A;
+}
+
+.root.tema-oscuro .admin-view .tab {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .admin-view .tab:selected {
+    -fx-background-color: #334155;
+}
+
+.root.tema-oscuro .admin-view .tab .tab-label {
+    -fx-text-fill: #CBD5E1;
+}
+
+.root.tema-oscuro .admin-view .tab:selected .tab-label {
+    -fx-text-fill: #93C5FD;
+}
+
+.root.tema-oscuro .admin-panel {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .admin-ruta {
+    -fx-background-color: #1E3A5F;
+    -fx-text-fill: #BFDBFE;
+}
+
+/* =========================================
+   NAVEGACION PRINCIPAL
+   ========================================= */
+
+.aplicacion-principal {
+    -fx-background-color: #F5F7FB;
+}
+
+/* Barra superior */
+
+.barra-superior {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #E2E8F0 transparent;
+    -fx-border-width: 0 0 1px 0;
+    -fx-alignment: center-left;
+}
+
+.usuario-info {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+
+.boton-cerrar-sesion {
+    -fx-background-color: #FEE2E2;
+    -fx-text-fill: #B91C1C;
+    -fx-font-weight: bold;
+    -fx-background-radius: 7px;
+    -fx-padding: 9px 15px;
+    -fx-cursor: hand;
+}
+
+.boton-cerrar-sesion:hover {
+    -fx-background-color: #FECACA;
+}
+
+/* Navegación por pestañas */
+
+.navegacion-principal {
+    -fx-background-color: #F5F7FB;
+    -fx-tab-min-height: 46px;
+    -fx-tab-max-height: 46px;
+}
+
+.navegacion-principal > .tab-header-area {
+    -fx-background-color: white;
+    -fx-padding: 8px 14px 0 14px;
+}
+
+.navegacion-principal .tab-header-background {
+    -fx-background-color: white;
+}
+
+.navegacion-principal .tab {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8px 8px 0 0;
+    -fx-padding: 10px 18px;
+    -fx-cursor: hand;
+}
+
+.navegacion-principal .tab .tab-label {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.navegacion-principal .tab:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+.navegacion-principal .tab:selected {
+    -fx-background-color: #EFF6FF;
+    -fx-border-color: transparent transparent #2563EB transparent;
+    -fx-border-width: 0 0 3px 0;
+}
+
+.navegacion-principal .tab:selected .tab-label {
+    -fx-text-fill: #2563EB;
+}
+
+.navegacion-principal > .tab-content-area {
+    -fx-background-color: #F5F7FB;
+}
+
+/* MODO OSCURO */
+
+.root.tema-oscuro .aplicacion-principal,
+.root.tema-oscuro .navegacion-principal,
+.root.tema-oscuro .navegacion-principal > .tab-content-area {
+    -fx-background-color: #0F172A;
+}
+
+.root.tema-oscuro .barra-superior,
+.root.tema-oscuro .navegacion-principal > .tab-header-area,
+.root.tema-oscuro .navegacion-principal .tab-header-background {
+    -fx-background-color: #1E293B;
+    -fx-border-color: transparent transparent #334155 transparent;
+}
+
+.root.tema-oscuro .usuario-info {
+    -fx-text-fill: #E2E8F0;
+}
+
+.root.tema-oscuro .navegacion-principal .tab .tab-label {
+    -fx-text-fill: #CBD5E1;
+}
+
+.root.tema-oscuro .navegacion-principal .tab:hover,
+.root.tema-oscuro .navegacion-principal .tab:selected {
+    -fx-background-color: #334155;
+}
+
+.root.tema-oscuro .navegacion-principal .tab:selected .tab-label {
+    -fx-text-fill: #93C5FD;
+}
+
+/* =================================================================
+   CORRECCIÓN DE TABLAS - MODO OSCURO 
+   ===============================================================*/
+
+.root.tema-oscuro .table-view {
+    -fx-background-color: #1E293B;
+    -fx-control-inner-background: #1E293B;
+    -fx-control-inner-background-alt: #263449;
+    -fx-table-cell-border-color: #334155;
+}
+
+.root.tema-oscuro .table-view .column-header-background {
+    -fx-background-color: #334155;
+}
+
+.root.tema-oscuro .table-view .column-header,
+.root.tema-oscuro .table-view .filler {
+    -fx-background-color: #334155;
+}
+
+.root.tema-oscuro .table-view .column-header .label {
+    -fx-text-fill: #F8FAFC;
+}
+
+.root.tema-oscuro .table-view .table-cell {
+    -fx-text-fill: #E2E8F0;
+}
+
+.root.tema-oscuro .table-view .table-row-cell {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: #E2E8F0;
+}
+
+.root.tema-oscuro .table-view .table-row-cell:odd {
+    -fx-background-color: #263449;
+}
+
+.root.tema-oscuro .table-view .table-row-cell:selected {
+    -fx-backround-color: #1D4ED8;
+    -fx-text-fill: white;
+}
+
+.root.tema-oscuro .table-view .table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+.root.tema-oscuro .table-view .placeholder .label {
+    -fx-text-fill: #94A3B8;
+}
+
+
+/* =========================================
+   LOGIN Y REGISTRO - MODO OSCURO
+   ========================================= */
+
+.root.tema-oscuro.login-view {
+    -fx-background-color: #0F172A;
+}
+
+.root.tema-oscuro.login-view .label {
+    -fx-text-fill: #E2E8F0;
+}
+
+.root.tema-oscuro.login-view .tab-content-area {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .scroll-pane {
+    -fx-background: #1E293B;
+    -fx-background-color: #1E293B;
+    -fx-border-color: transparent;
+}
+
+.root.tema-oscuro.login-view .scroll-pane .viewport {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .scroll-pane .content {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .text-field,
+.root.tema-oscuro.login-view .password-field {
+    -fx-background-color: #1E293B;
+    -fx-text-fill: #F8FAFC;
+    -fx-prompt-text-fill: #94A3B8;
+    -fx-border-color: #475569;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+}
+
+.root.tema-oscuro.login-view .tab {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .tab .tab-label {
+    -fx-text-fill: #E2E8F0;
+}
+
+.root.tema-oscuro.login-view .tab:selected {
+    -fx-background-color: #334155;
+}
+
+.root.tema-oscuro.login-view .button {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+
+/* =========================================
+   CORRECCIONES VISUALES DEL TABPANE OSCURO
+   ========================================= */
+
+/* Fondo completo de la zona de pestañas */
+.root.tema-oscuro .login-view .tab-pane {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .tab-pane .tab-header-area {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .tab-pane .tab-header-background {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .tab-pane .headers-region {
+    -fx-background-color: #1E293B;
+}
+
+/* Pestañas */
+.root.tema-oscuro .login-view .tab-pane .tab {
+    -fx-background-color: #263449;
+    -fx-border-color: #475569;
+}
+
+.root.tema-oscuro .login-view .tab-pane .tab:selected {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #60A5FA;
+}
+
+/* Área de contenido */
+.root.tema-oscuro .login-view .tab-pane .tab-content-area {
+    -fx-background-color: #1E293B;
+}
+
+/* Barra de desplazamiento */
+.root.tema-oscuro .login-view .scroll-bar {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .scroll-bar .track {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .scroll-bar .thumb {
+    -fx-background-color: #475569;
+    -fx-background-radius: 8px;
+}
+
+.root.tema-oscuro .login-view .scroll-bar .increment-button,
+.root.tema-oscuro .login-view .scroll-bar .decrement-button {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro .login-view .scroll-bar .increment-arrow,
+.root.tema-oscuro .login-view .scroll-bar .decrement-arrow {
+    -fx-background-color: #94A3B8;
+}
+
+
+/* CORRECCIÓN DEFINITIVA: FONDOS DEL LOGIN EN MODO OSCURO */
+
+/* Contenedor de la ventana */
+.root.tema-oscuro.login-view {
+    -fx-background-color: #0F172A;
+}
+
+/* TabPane y encabezado */
+.root.tema-oscuro.login-view .tab-pane {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .tab-pane .tab-header-area {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .tab-pane .headers-region {
+    -fx-background-color: #1E293B;
+}
+
+/* Área donde aparecen los formularios */
+.root.tema-oscuro.login-view .tab-pane .tab-content-area {
+    -fx-background-color: #1E293B;
+    -fx-border-color: transparent;
+}
+
+/* Pestañas */
+.root.tema-oscuro.login-view .tab-pane .tab {
+    -fx-background-color: #263449;
+    -fx-border-color: #475569;
+}
+
+.root.tema-oscuro.login-view .tab-pane .tab:selected {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .tab-pane .tab-label {
+    -fx-text-fill: #E2E8F0;
+}
+
+/* ScrollPane */
+.root.tema-oscuro.login-view .scroll-pane {
+    -fx-background-color: #1E293B;
+    -fx-background: #1E293B;
+    -fx-border-color: transparent;
+}
+
+.root.tema-oscuro.login-view .scroll-pane .viewport {
+    -fx-background-color: #1E293B;
+}
+
+/* Barras de desplazamiento */
+.root.tema-oscuro.login-view .scroll-bar {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .scroll-bar .track {
+    -fx-background-color: #1E293B;
+}
+
+.root.tema-oscuro.login-view .scroll-bar .thumb {
+    -fx-background-color: #475569;
+}
